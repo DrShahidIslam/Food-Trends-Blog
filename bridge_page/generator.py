@@ -571,6 +571,15 @@ def generate_recipe_bridge_page(
             color: #998a80;
             padding: 30px 15px 15px;
         }}
+
+        /* One-tap CTA (above the fold) */
+        .onetap-cta {{
+            margin: 4px 0 18px;
+            padding: 18px 24px;
+            font-size: 1.08rem;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }}
     </style>
 </head>
 <body>
@@ -594,6 +603,8 @@ def generate_recipe_bridge_page(
 
             <div class="recipe-body">
                 <h1>{clean_title}</h1>
+
+                <a href="{target_wp_url}" class="btn-primary onetap-cta" rel="noopener" data-onetap="1"><span>Get the Full Recipe →</span></a>
 
                 <div class="meta-pills">
                     <span class="pill">⏱ {prep_min}M PREP</span>
